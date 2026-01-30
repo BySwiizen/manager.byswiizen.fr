@@ -1,0 +1,5 @@
+* text=AUTO
+
+*.html text diff=HTML
+*.css text diff=CSS
+*.js text
